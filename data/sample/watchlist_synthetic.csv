@@ -1,0 +1,4 @@
+list_id,name,aliases,country,program
+SYN-001,Ivan Petrov Testov,Ivan Petrof;Иван Петров,ZZ,SYNTHETIC-SANCTIONS
+SYN-002,Acme Shell Holdings Ltd,Acme Shell;ASH Ltd,ZZ,SYNTHETIC-SANCTIONS
+SYN-003,,,ZZ,SYNTHETIC-SANCTIONS

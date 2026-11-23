@@ -1,0 +1,17 @@
+# Local development only. Synthetic/public data only. Bound to localhost.
+services:
+  opensearch:
+    image: opensearchproject/opensearch:2.17.1
+    environment:
+      - discovery.type=single-node
+      - DISABLE_SECURITY_PLUGIN=true
+      - OPENSEARCH_JAVA_OPTS=-Xms512m -Xmx512m
+    ports: ["127.0.0.1:9200:9200"]
+  qdrant:
+    image: qdrant/qdrant:v1.12.4
+    ports: ["127.0.0.1:6333:6333"]
+  neo4j:
+    image: neo4j:5.26
+    environment:
+      - NEO4J_AUTH=neo4j/local-dev-only
+    ports: ["127.0.0.1:7474:7474", "127.0.0.1:7687:7687"]
