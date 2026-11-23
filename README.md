@@ -14,6 +14,7 @@ A prototype for the Financial Crimes Technology (FCT) group. It screens a client
 | 4 | `step4_embedding` | Vectors from a hashing embedder (default) or a multilingual model (`fastembed`, optional). |
 | 5 | `step5_indexing` | Dual index: BM25 lexical and cosine vector, built in memory. |
 | 6 | `step6_hybrid` | Rank-fuses both indexes, resolves entities in a graph, scores name similarity, and explains each hit. |
+| UI | `webapp` | Local search page over Step 6 (standard library only). |
 
 Design notes for each step are in [docs/steps/](docs/steps/). Measured quality is in [docs/evaluation.md](docs/evaluation.md).
 
@@ -35,6 +36,17 @@ python3 -m amie.step6_hybrid --query "Ivan Petroff Testov" --query "Иван П�
 ```
 
 Add `--json` to the last command for the full record, including the audit block.
+
+### Local web page
+```bash
+python3 -m amie.webapp            # then open http://127.0.0.1:8000/
+python3 -m amie.webapp --in /tmp/real/embeddings.jsonl --port 8000   # e.g. the full OFAC index
+```
+Type a name and get ranked candidates with the match explanation, watchlist program, adverse-media evidence and an audit line. It uses only the standard library and binds to `127.0.0.1`. There is **no authentication**, so do not expose it beyond your machine. Client names are never written to the server log.
+
+![AMIE screening page, showing "Ivan Petroff Testov" matched to the synthetic watchlist entry with two adverse-media articles](docs/images/screening-page.png)
+
+*Synthetic sample data. A misspelled name matches the listed entity and is marked REVIEW REQUIRED.*
 
 ### Real OFAC data
 Download `sdn.csv` and `alt.csv` from `https://www.treasury.gov/ofac/downloads/` into `data/real/` (git-ignored), then run Step 1 on `data/real`. The full list (about 19,600 entries) runs through Steps 1-4 in roughly 15 seconds with the hashing embedder.

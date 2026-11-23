@@ -20,6 +20,7 @@ Python 3.11+. `uv` and `docker` are not installed in this environment, so use pi
   4. `python3 -m amie.step4_embedding` → `out/embeddings.jsonl`
   5. `python3 -m amie.step5_indexing --query "Ivan Petroff Testov"` (in-memory index; prints lexical and vector rankings)
   6. `python3 -m amie.step6_hybrid --query "Ivan Petroff Testov"` (screening result; `--json` for the full record)
+- Web page: `python3 -m amie.webapp [--in out/embeddings.jsonl] [--port 8000]` serves a search UI on 127.0.0.1 only (no auth). It never logs query text; keep it that way. Results are rendered with `textContent`, never `innerHTML` (a test enforces this).
 - Semantic embeddings: `python3 -m pip install -e ".[ml]"`, then `python3 -m amie.step4_embedding --embedder fastembed`. Tests in `tests/step4/test_fastembed.py` skip when `fastembed` or the model is unavailable.
 - Real OFAC data: download `sdn.csv` and `alt.csv` from `https://www.treasury.gov/ofac/downloads/` into `data/real/` (git-ignored) and point Step 1 at that folder.
 - Evaluation: `python3 -m amie.evaluation --docs out/documents.jsonl --embeddings out/embeddings.jsonl [--embeddings other.jsonl]` writes `docs/evaluation.md` (labelled name variants built from the loaded watchlist; seeded, reproducible).
