@@ -1,0 +1,51 @@
+{
+  "query": "Maduro Nicolas",
+  "query_key": "maduro nicolas",
+  "status": "candidates",
+  "hits": [
+    {
+      "entity": "Nicolas MADURO MOROS",
+      "on_watchlist": true,
+      "list_entry": "sdn.csv:22790",
+      "list_metadata": {
+        "program": "VENEZUELA] [IRAN-CON-ARMS-EO",
+        "type": "individual",
+        "sdn_name": "MADURO MOROS, Nicolas",
+        "remarks": "DOB 23 Nov 1962; POB Caracas, Venezuela; citizen Venezuela; Gender Male; Cedula No. 5892464 (Venezuela); President of the Bolivarian Republic of Venezuela."
+      },
+      "matched_name": "Nicolas MADURO MOROS",
+      "similarity": 0.765,
+      "match_type": "partial",
+      "adverse_media": [],
+      "related_entities": [],
+      "explanation": "'Maduro Nicolas' vs 'Nicolas MADURO MOROS': only a partial name match, similarity 0.76. Entity 'Nicolas MADURO MOROS' is a watchlist entry. 0 adverse-media chunk(s) mention it. Candidate only: analyst review required.",
+      "disposition": "REVIEW_REQUIRED"
+    },
+    {
+      "entity": "Nicolas Ernesto MADURO GUERRA",
+      "on_watchlist": true,
+      "list_entry": "sdn.csv:26946",
+      "list_metadata": {
+        "program": "VENEZUELA",
+        "type": "individual",
+        "sdn_name": "MADURO GUERRA, Nicolas Ernesto",
+        "remarks": "DOB 21 Jun 1990; Gender Male; Cedula No. 19398759 (Venezuela)."
+      },
+      "matched_name": "Nicolas Ernesto MADURO GUERRA",
+      "similarity": 0.667,
+      "match_type": "partial",
+      "adverse_media": [],
+      "related_entities": [],
+      "explanation": "'Maduro Nicolas' vs 'Nicolas Ernesto MADURO GUERRA': only a partial name match, similarity 0.67. Entity 'Nicolas Ernesto MADURO GUERRA' is a watchlist entry. 0 adverse-media chunk(s) mention it. Candidate only: analyst review required.",
+      "disposition": "REVIEW_REQUIRED"
+    }
+  ],
+  "audit": {
+    "screened_at": "2026-11-24T02:41:57.134361+00:00",
+    "pipeline_version": "0.1.0",
+    "embedding_model": "hashing-v1-d256",
+    "similarity_threshold": 0.6,
+    "retrieval_depth": 20,
+    "chunks_indexed": 19604
+  }
+}

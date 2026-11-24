@@ -1,0 +1,14 @@
+{
+  "query": "Jane Elizabeth Carter",
+  "query_key": "jane elizabeth carter",
+  "status": "no_candidates",
+  "hits": [],
+  "audit": {
+    "screened_at": "2026-11-24T02:42:00.517085+00:00",
+    "pipeline_version": "0.1.0",
+    "embedding_model": "hashing-v1-d256",
+    "similarity_threshold": 0.6,
+    "retrieval_depth": 20,
+    "chunks_indexed": 19604
+  }
+}

@@ -1,0 +1,11 @@
+query,scenario,expected,status,top_entity,similarity,match_type,program,news_articles,candidates,as_expected
+Nicolas Maduro Moros,exact name on OFAC,match,candidates,Nicolas MADURO MOROS,1.0,exact_normalised,VENEZUELA] [IRAN-CON-ARMS-EO,0,1,yes
+Maduro Nicolas,name order swapped,match,candidates,Nicolas MADURO MOROS,0.765,partial,VENEZUELA] [IRAN-CON-ARMS-EO,0,2,NO
+Nicolas Maduro Moroz,one-letter typo,match,candidates,Nicolas MADURO MOROS,0.85,close_variant,VENEZUELA] [IRAN-CON-ARMS-EO,0,1,yes
+Muhammad Zaydan,listed ALIAS of 'Abu ABBAS',match,candidates,Abu ABBAS,1.0,exact_normalised,SDGT,0,3,yes
+Banco Nacional de Cuba,"company, exact",match,candidates,BANCO NACIONAL DE CUBA,1.0,exact_normalised,CUBA,0,1,yes
+Aerocaribean Airlines,"company, misspelled",match,candidates,AEROCARIBBEAN AIRLINES,1.0,exact_normalised,CUBA,0,1,yes
+Иван Петров Тестов,Cyrillic spelling of synthetic entry (+news),match,candidates,Ivan Petrov Testov,1.0,exact_normalised,SYNTHETIC-SANCTIONS,2,1,yes
+Acme Shell Holdings,name without 'Ltd' (+news),match,candidates,Acme Shell Holdings Ltd,0.85,close_variant,SYNTHETIC-SANCTIONS,1,1,yes
+Bernie Madoff,"fraudster, not sanctioned",no match,no_candidates,,,,,0,0,yes
+Jane Elizabeth Carter,ordinary unlisted name,no match,no_candidates,,,,,0,0,yes

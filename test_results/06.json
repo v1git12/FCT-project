@@ -1,0 +1,33 @@
+{
+  "query": "Aerocaribean Airlines",
+  "query_key": "aerocaribean airlines",
+  "status": "candidates",
+  "hits": [
+    {
+      "entity": "AEROCARIBBEAN AIRLINES",
+      "on_watchlist": true,
+      "list_entry": "sdn.csv:36",
+      "list_metadata": {
+        "program": "CUBA",
+        "type": "entity",
+        "sdn_name": "AEROCARIBBEAN AIRLINES",
+        "remarks": ""
+      },
+      "matched_name": "AEROCARIBBEAN AIRLINES",
+      "similarity": 1.0,
+      "match_type": "exact_normalised",
+      "adverse_media": [],
+      "related_entities": [],
+      "explanation": "'Aerocaribean Airlines' vs 'AEROCARIBBEAN AIRLINES': identical after normalisation (case, accents, script, spelling), similarity 1.00. Entity 'AEROCARIBBEAN AIRLINES' is a watchlist entry. 0 adverse-media chunk(s) mention it. Candidate only: analyst review required.",
+      "disposition": "REVIEW_REQUIRED"
+    }
+  ],
+  "audit": {
+    "screened_at": "2026-11-24T02:41:58.847002+00:00",
+    "pipeline_version": "0.1.0",
+    "embedding_model": "hashing-v1-d256",
+    "similarity_threshold": 0.6,
+    "retrieval_depth": 20,
+    "chunks_indexed": 19604
+  }
+}

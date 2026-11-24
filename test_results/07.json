@@ -1,0 +1,46 @@
+{
+  "query": "Иван Петров Тестов",
+  "query_key": "ivan petrov testov",
+  "status": "candidates",
+  "hits": [
+    {
+      "entity": "Ivan Petrov Testov",
+      "on_watchlist": true,
+      "list_entry": "watchlist_synthetic.csv:SYN-001",
+      "list_metadata": {
+        "country": "ZZ",
+        "program": "SYNTHETIC-SANCTIONS"
+      },
+      "matched_name": "Ivan Petrov Testov",
+      "similarity": 1.0,
+      "match_type": "exact_normalised",
+      "adverse_media": [
+        {
+          "chunk_id": "article_synthetic.html:4d9361ac19a9183d#0",
+          "source": "article_synthetic.html",
+          "source_type": "news",
+          "snippet": "Ivan Petrov Testov was charged with fraud in a synthetic case.",
+          "retrieved": true
+        },
+        {
+          "chunk_id": "news_synthetic.json:https://example.test/b1#0",
+          "source": "news_synthetic.json",
+          "source_type": "news",
+          "snippet": "Иван Петров Тестов обвинён Синтетическая статья о мошенничестве.",
+          "retrieved": true
+        }
+      ],
+      "related_entities": [],
+      "explanation": "'Иван Петров Тестов' vs 'Ivan Petrov Testov': identical after normalisation (case, accents, script, spelling), similarity 1.00. Entity 'Ivan Petrov Testov' is a watchlist entry. 2 adverse-media chunk(s) mention it. Candidate only: analyst review required.",
+      "disposition": "REVIEW_REQUIRED"
+    }
+  ],
+  "audit": {
+    "screened_at": "2026-11-24T02:41:59.285258+00:00",
+    "pipeline_version": "0.1.0",
+    "embedding_model": "hashing-v1-d256",
+    "similarity_threshold": 0.6,
+    "retrieval_depth": 20,
+    "chunks_indexed": 19604
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "query": "Acme Shell Holdings",
+  "query_key": "acme shel holdings",
+  "status": "candidates",
+  "hits": [
+    {
+      "entity": "Acme Shell Holdings Ltd",
+      "on_watchlist": true,
+      "list_entry": "watchlist_synthetic.csv:SYN-002",
+      "list_metadata": {
+        "country": "ZZ",
+        "program": "SYNTHETIC-SANCTIONS"
+      },
+      "matched_name": "Acme Shell Holdings Ltd",
+      "similarity": 0.85,
+      "match_type": "close_variant",
+      "adverse_media": [
+        {
+          "chunk_id": "news_synthetic.rss:https://example.test/a1#0",
+          "source": "news_synthetic.rss",
+          "source_type": "news",
+          "snippet": "Acme Shell Holdings probed Regulators opened a synthetic probe into Acme Shell Holdings Ltd.",
+          "retrieved": true
+        }
+      ],
+      "related_entities": [],
+      "explanation": "'Acme Shell Holdings' vs 'Acme Shell Holdings Ltd': a close spelling/script variant, similarity 0.85. Entity 'Acme Shell Holdings Ltd' is a watchlist entry. 1 adverse-media chunk(s) mention it. Candidate only: analyst review required.",
+      "disposition": "REVIEW_REQUIRED"
+    }
+  ],
+  "audit": {
+    "screened_at": "2026-11-24T02:41:59.695061+00:00",
+    "pipeline_version": "0.1.0",
+    "embedding_model": "hashing-v1-d256",
+    "similarity_threshold": 0.6,
+    "retrieval_depth": 20,
+    "chunks_indexed": 19604
+  }
+}

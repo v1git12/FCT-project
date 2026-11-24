@@ -1,0 +1,69 @@
+{
+  "query": "Muhammad Zaydan",
+  "query_key": "muhamad zaidan",
+  "status": "candidates",
+  "hits": [
+    {
+      "entity": "Abu ABBAS",
+      "on_watchlist": true,
+      "list_entry": "sdn.csv:2674",
+      "list_metadata": {
+        "program": "SDGT",
+        "type": "individual",
+        "sdn_name": "ABBAS, Abu",
+        "remarks": "DOB 10 Dec 1948; Secondary sanctions risk: section 1(b) of Executive Order 13224, as amended by Executive Order 13886; Director of PALESTINE LIBERATION FRONT - ABU ABBAS FACTION."
+      },
+      "matched_name": "Muhammad ZAYDAN",
+      "similarity": 1.0,
+      "match_type": "exact_normalised",
+      "adverse_media": [],
+      "related_entities": [],
+      "explanation": "'Muhammad Zaydan' vs 'Muhammad ZAYDAN': identical after normalisation (case, accents, script, spelling), similarity 1.00. Entity 'Abu ABBAS' is a watchlist entry. 0 adverse-media chunk(s) mention it. Candidate only: analyst review required.",
+      "disposition": "REVIEW_REQUIRED"
+    },
+    {
+      "entity": "Mohamed EL ZEIN",
+      "on_watchlist": true,
+      "list_entry": "sdn.csv:39663",
+      "list_metadata": {
+        "program": "SDGT",
+        "type": "individual",
+        "sdn_name": "EL ZEIN, Mohamed",
+        "remarks": "DOB 17 Feb 1987; nationality Lebanon; Gender Male; Secondary sanctions risk: section 1(b) of Executive Order 13224, as amended by Executive Order 13886; Passport 3090014 (Lebanon) expires 09 Mar 2020; Linked To: HIZBALLAH; Linked To: ISLAMIC REVOLUTIONARY GUARD CORPS (IRGC)-QODS FORCE."
+      },
+      "matched_name": "Muhammad AL-ZAYN",
+      "similarity": 0.69,
+      "match_type": "partial",
+      "adverse_media": [],
+      "related_entities": [],
+      "explanation": "'Muhammad Zaydan' vs 'Muhammad AL-ZAYN': only a partial name match, similarity 0.69. Entity 'Mohamed EL ZEIN' is a watchlist entry. 0 adverse-media chunk(s) mention it. Candidate only: analyst review required.",
+      "disposition": "REVIEW_REQUIRED"
+    },
+    {
+      "entity": "Muhammad HAYDAR",
+      "on_watchlist": true,
+      "list_entry": "sdn.csv:27321",
+      "list_metadata": {
+        "program": "SDGT",
+        "type": "individual",
+        "sdn_name": "HAYDAR, Muhammad",
+        "remarks": "DOB 25 Nov 1959; POB Kabrika, Lebanon; Gender Male; Secondary sanctions risk: section 1(b) of Executive Order 13224, as amended by Executive Order 13886; Passport 469/2005 (Lebanon); a.k.a. 'HAYDAR, Abu Ali'."
+      },
+      "matched_name": "Muhammad HAYDAR",
+      "similarity": 0.643,
+      "match_type": "partial",
+      "adverse_media": [],
+      "related_entities": [],
+      "explanation": "'Muhammad Zaydan' vs 'Muhammad HAYDAR': only a partial name match, similarity 0.64. Entity 'Muhammad HAYDAR' is a watchlist entry. 0 adverse-media chunk(s) mention it. Candidate only: analyst review required.",
+      "disposition": "REVIEW_REQUIRED"
+    }
+  ],
+  "audit": {
+    "screened_at": "2026-11-24T02:41:58.002253+00:00",
+    "pipeline_version": "0.1.0",
+    "embedding_model": "hashing-v1-d256",
+    "similarity_threshold": 0.6,
+    "retrieval_depth": 20,
+    "chunks_indexed": 19604
+  }
+}
